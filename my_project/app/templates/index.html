@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="{{ url_for('static', filename='css/styleindex.css') }}">
 <script>document.documentElement.className+=" js";</script>
 </head>
-<body style="--brand-logo: url('{{ url_for('static', filename='image/star-logo.png') }}');">
+<body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -53,9 +53,9 @@
       <div class="hero-bg-logo">
         <img src="{{ url_for('static', filename='image/star-logo.png') }}" alt="">
       </div>
-      <img src="{{ url_for('static', filename='image/group_photo1.jpg') }}" alt="">
-      <img src="{{ url_for('static', filename='image/three_students.jpg') }}" alt="">
-      <img src="{{ url_for('static', filename='image/group_photo3.jpg') }}" alt="">
+      <img src="{{ url_for('static', filename='image/DSC_7864.JPG') }}" alt="">
+      <img src="{{ url_for('static', filename='image/DSC_7627 (1).JPG') }}" alt="">
+      <img src="{{ url_for('static', filename='image/DSC_7642 - Copy.JPG') }}" alt="">
       <img src="{{ url_for('static', filename='image/why_she_looking.jpg') }}" alt="">
       <img src="{{ url_for('static', filename='image/DSC_7607.JPG') }}" alt="" decoding="async">
       <img src="{{ url_for('static', filename='image/DSC_7614.JPG') }}" alt="" decoding="async">
@@ -63,46 +63,61 @@
       <img src="{{ url_for('static', filename='image/DSC_7628.JPG') }}" alt="" decoding="async">
       <img src="{{ url_for('static', filename='image/DSC_7636.JPG') }}" alt="" decoding="async">
       <img src="{{ url_for('static', filename='image/DSC_7644.JPG') }}" alt="" decoding="async">
-      <img src="{{ url_for('static', filename='image/hero/hero-graduation-07-graduates-waving-heart.jpg') }}" alt="" decoding="async">
-      <img src="{{ url_for('static', filename='image/hero/hero-graduation-08-graduate-taking-photo.jpg') }}" alt="" decoding="async">
-      <img src="{{ url_for('static', filename='image/hero/hero-graduation-09-graduates-selfie-bouquet.jpg') }}" alt="" decoding="async">
-      <img src="{{ url_for('static', filename='image/hero/hero-graduation-10-graduate-pair-blue-sash.jpg') }}" alt="" decoding="async">
+      <img src="{{ url_for('static', filename='image/DSC_7625.JPG') }}" alt="" decoding="async">
+      <img src="{{ url_for('static', filename='image/DSC_7638 - Copy.JPG') }}" alt="" decoding="async">
+      <img src="{{ url_for('static', filename='image/DSC_7619.JPG') }}" alt="" decoding="async">
+      <img src="{{ url_for('static', filename='image/6256014961125561279.jpg') }}" alt="" decoding="async">
     </div>
     <div class="hero-decor" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow eyebrow-on-dark">Admissions Open — 2026 / 2027</p>
-        <h1 id="hero-heading">Star Leading to Success!</h1>
+        <p class="eyebrow eyebrow-on-dark">Graduation Memories Class-Of- (2026 / 2027)</p>
+        <h1 id="hero-heading">Star Leading to <span class="hero-title-accent">Success!</span></h1>
         <p class="hero-lead">Star International College is one of the leading hospitality schools in Myanmar, preparing students for careers in hotels, tourism and culinary arts since 2005.</p>
         <div class="hero-actions">
           <a class="btn btn-outline" href="#programs">Explore Programs</a>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-      </div>
     </div>
-  </section>
+    <!-- Stationary impact bar at the bottom of the hero (not floating or sticky). -->
+    <aside class="hero-stats-bottom" aria-labelledby="hero-stats-title">
+      <div class="hero-stats-intro">
+        <p class="hero-stats-kicker">The Star Impact</p>
+        <h2 id="hero-stats-title">Our story in numbers.</h2>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-topline">
+          <svg class="hero-stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v7"/></svg>
 
-  <!-- STATS -->
-  <section class="stats-strip" aria-label="Star International College Myanmar at a glance">
-    <div class="container stats-grid">
-      <div class="stat-block">
-        <span class="stat-number">55,678</span>
-        <span class="stat-label">Total students graduated</span>
+          <strong class="hero-stat-number">55,678</strong>
+        </div>
+        <span class="hero-stat-label">Total students graduated</span>
       </div>
-      <div class="stat-block">
-        <span class="stat-number stat-number-gold">35,218</span>
-        <span class="stat-label">Graduates working in hospitality</span>
+      <div class="hero-stat">
+        <div class="hero-stat-topline">
+          <svg class="hero-stat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="8" height="13"/><path d="M12 20V4h8v16M7 11h2m-2 4h2m8-7h1m-1 4h1m-1 4h1M2 20h20"/></svg>
+
+          <strong class="hero-stat-number">35,218</strong>
+        </div>
+        <span class="hero-stat-label">Graduates working in hospitality</span>
       </div>
-      <div class="stat-block">
-        <span class="stat-number">16,707</span>
-        <span class="stat-label">Graduates in managerial roles or above</span>
+      <div class="hero-stat">
+        <div class="hero-stat-topline">
+          <svg class="hero-stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 4 5v1"/></svg>
+
+          <strong class="hero-stat-number">16,707</strong>
+        </div>
+        <span class="hero-stat-label">Graduates in managerial roles or above</span>
       </div>
-      <div class="stat-block">
-        <span class="stat-number stat-number-gold">2,400</span>
-        <span class="stat-label">Students join each year</span>
+      <div class="hero-stat">
+        <div class="hero-stat-topline">
+          <svg class="hero-stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V13h4v7M10 20V9h4v11M17 20V5h4v15M2 20h20"/></svg>
+
+          <strong class="hero-stat-number">2,400</strong>
+        </div>
+        <span class="hero-stat-label">Students join each year</span>
       </div>
-    </div>
+    </aside>
   </section>
 
   <!-- ABOUT -->
@@ -190,45 +205,51 @@
     </div>
   </section>
 
-  <!-- GALLERY (slideshow) -->
+  <!-- GALLERY -->
   <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
     <div class="container">
       <div class="section-intro">
         <p class="eyebrow">Campus Life</p>
-        <h2 id="gallery-heading">Moments from our college community</h2>
-        <p>A look at graduation day, student life, and the people who make Star International College Myanmar feel like home.</p>
+        <h2 id="gallery-heading">Gallery</h2>
+        <p>A glimpse into campus life, student activities, and memorable events at Star International College.</p>
       </div>
 
-      <div class="slideshow" id="campus-slideshow" role="region" aria-roledescription="carousel" aria-label="Campus life photos">
-        <div class="slideshow-track" id="slideshow-track">
+      <div class="gallery-photo-grid" aria-label="Campus life gallery highlights">
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/DSC_8240.JPG') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Graduates and faculty celebrating together">
+            <img src="{{ url_for('static', filename='image/group_photo1.jpg') }}" alt="Graduates and faculty celebrating together" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/three_students.jpg') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Graduating students smiling together">
+            <img src="{{ url_for('static', filename='image/three_students.jpg') }}" alt="Graduating students smiling together" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/why_she_looking.jpg') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Graduates celebrating at the ceremony">
+            <img src="{{ url_for('static', filename='image/why_she_looking.jpg') }}" alt="Graduates celebrating at the ceremony" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/group_photo3.jpg') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Students and staff gathered outside the college">
+            <img src="{{ url_for('static', filename='image/group_photo3.jpg') }}" alt="Students and staff gathered outside the college" loading="lazy" decoding="async">
+          </a>
+      </div>
 
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5">
-            <img src="{{ url_for('static', filename='image/group_photo1.jpg') }}" alt="Graduates, faculty, and families on stage at the 36th Graduation Ceremony of Star International College">
-            <p class="slide-caption"></p>
-          </div>
-
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5">
-            <img src="{{ url_for('static', filename='image/group_photo2.jpg') }}" alt="College leadership and faculty on stage during the 36th Graduation Ceremony">
-            <p class="slide-caption"></p>
-          </div>
-
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
-            <img src="{{ url_for('static', filename='image/three_students.jpg') }}" alt="Graduating students in sashes seated together at the ceremony">
-            <p class="slide-caption"></p>
-          </div>
-
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
-            <img src="{{ url_for('static', filename='image/why_she_looking.jpg') }}" alt="Graduates in caps and gowns taking photos during the ceremony">
-            <p class="slide-caption"></p>
-          </div>
-
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
-            <img src="{{ url_for('static', filename='image/group_photo3.jpg') }}" alt="Students and staff outside the college building during the Maritime English Proficiency Test">
-            <p class="slide-caption"></p>
-          </div>
-
+      <details class="gallery-more">
+        <summary class="gallery-more-button">
+          <span class="gallery-show-label">View Full Gallery</span>
+          <span class="gallery-hide-label">Show Less</span>
+          <span class="gallery-arrow" aria-hidden="true">›</span>
+        </summary>
+        <div class="gallery-photo-grid" aria-label="More campus life photographs">
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/group_photo2.jpg') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Faculty and college leadership at graduation">
+            <img src="{{ url_for('static', filename='image/group_photo2.jpg') }}" alt="Faculty and college leadership at graduation" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/DSC_7607.JPG') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: College graduation memories">
+            <img src="{{ url_for('static', filename='image/DSC_7607.JPG') }}" alt="College graduation memories" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/DSC_7625.JPG') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Students celebrating a college event">
+            <img src="{{ url_for('static', filename='image/DSC_7625.JPG') }}" alt="Students celebrating a college event" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-photo" href="{{ url_for('static', filename='image/DSC_7644.JPG') }}" target="_blank" rel="noopener noreferrer" aria-label="View photo: Moments from Star International College">
+            <img src="{{ url_for('static', filename='image/DSC_7644.JPG') }}" alt="Moments from Star International College" loading="lazy" decoding="async">
+          </a>
         </div>
-      </div>
+      </details>
     </div>
   </section>
 
@@ -279,7 +300,6 @@
   <section class="star-principles" id="star-principles" aria-labelledby="star-heading">
     <div class="container">
       <div class="section-intro">
-        <p class="eyebrow">Our approach</p>
         <h2 id="star-heading">Four Star principles leading to success</h2>
       </div>
       <ul class="star-grid" role="list">
@@ -388,6 +408,9 @@
   });
 })();
 </script>
+
+
+
 
 </body>
 </html>
