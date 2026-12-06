@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ url_for('static', filename='css/styleindex.css') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='css/programs.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/programs-pixel-photo.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/programs-oxford.css') }}">
 </head>
-<body style="--brand-logo: url('{{ url_for('static', filename='image/star-logo.png') }}');">
+<body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -46,7 +46,7 @@
   </div>
 </header>
 
-<main id="main-content">
+<main id="main-content" class="programs-page">
 
   <section class="page-hero" aria-labelledby="page-title">
     <div class="container">
@@ -61,12 +61,43 @@
     </div>
   </section>
 
-  <nav class="program-jump" aria-label="Program types">
+  <section class="programme-search" aria-labelledby="programme-search-heading" hidden>
     <div class="container">
-      <ul><li><a href="#degrees">Degree and foundation programs <span>2</span></a></li><li><a href="#diplomas">Diplomas <span>4</span></a></li><li><a href="#certificates">Certificates <span>6</span></a></li><li><a href="#short-courses">Short courses <span>9</span></a></li></ul>
+      <h2 id="programme-search-heading">Find your programme</h2>
+      <form id="programme-search-form" role="search">
+        <label class="programme-sr-only" for="programme-query">Search programmes</label>
+        <input type="search" id="programme-query" placeholder="Search by programme name or subject..." autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
     </div>
-  </nav>
+  </section>
 
+  <div class="container programme-directory">
+    <aside class="programme-sidebar" aria-label="Programme navigation and guidance">
+      <nav class="program-jump" aria-labelledby="programme-types-heading">
+        <h2 id="programme-types-heading">Programme types</h2>
+        <ul>
+          <li><a href="#programme-results" data-category="all" aria-current="true">All programmes <span>21</span></a></li>
+          <li><a href="#degrees" data-category="degrees">Degree and foundation programs <span>2</span></a></li>
+          <li><a href="#diplomas" data-category="diplomas">Diplomas <span>4</span></a></li>
+          <li><a href="#certificates" data-category="certificates">Certificates <span>6</span></a></li>
+          <li><a href="#short-courses" data-category="short-courses">Short courses <span>9</span></a></li>
+        </ul>
+      </nav>
+      <div class="programme-guidance">
+        <h2>Need guidance?</h2>
+        <p>Speak with our student services team.</p>
+        <a href="#contact">Contact us</a>
+      </div>
+    </aside>
+
+    <div id="programme-results" class="programme-results">
+      <p class="programme-count" id="programme-count" role="status" aria-live="polite">Showing 21 programmes</p>
+      <div id="programme-empty" hidden>
+        <h2>No programmes found</h2>
+        <p>Try another search term or select a different programme type.</p>
+        <button type="button" id="programme-reset">Clear filters</button>
+      </div>
   <section id="degrees" class="program-section" aria-labelledby="degrees-heading">
     <div class="container">
       <h2 id="degrees-heading" class="program-section-title">Degree and foundation programs</h2>
@@ -329,6 +360,8 @@
       </ul>
     </div>
   </section>
+    </div>
+  </div>
 
   <section class="program-help" aria-labelledby="help-heading">
     <div class="container">
@@ -408,6 +441,76 @@
     </div>
   </div>
 </footer>
+
+<script>
+(function () {
+    'use strict';
+    const root = document.querySelector('.programs-page');
+    if (!root) return;
+
+    const form = root.querySelector('#programme-search-form');
+    const input = root.querySelector('#programme-query');
+    const count = root.querySelector('#programme-count');
+    const empty = root.querySelector('#programme-empty');
+    const links = Array.from(root.querySelectorAll('[data-category]'));
+    const groups = Array.from(root.querySelectorAll('.programme-results .program-section'));
+    let category = 'all';
+
+    const normalise = value => value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const entries = groups.map(group => ({
+        group,
+        cards: Array.from(group.querySelectorAll('.program-card')).map(card => ({
+            card,
+            text: normalise(card.textContent + ' ' + group.querySelector('h2').textContent)
+        }))
+    }));
+
+    function update() {
+        const terms = normalise(input.value).split(/\s+/).filter(Boolean);
+        let total = 0;
+        entries.forEach(({ group, cards }) => {
+            let visible = 0;
+            cards.forEach(({ card, text }) => {
+                const matches = (category === 'all' || category === group.id) &&
+                    terms.every(term => text.includes(term));
+                card.hidden = !matches;
+                if (matches) visible++;
+            });
+            group.hidden = visible === 0;
+            total += visible;
+        });
+        links.forEach(link => {
+            if (link.dataset.category === category) link.setAttribute('aria-current', 'true');
+            else link.removeAttribute('aria-current');
+        });
+        count.textContent = 'Showing ' + total + (total === 1 ? ' programme' : ' programmes');
+        empty.hidden = total !== 0;
+    }
+
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+        update();
+    });
+    input.addEventListener('input', update);
+    links.forEach(link => link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        category = link.dataset.category;
+        update();
+    }));
+    root.querySelector('#programme-reset').addEventListener('click', () => {
+        input.value = '';
+        category = 'all';
+        update();
+        input.focus();
+    });
+    root.querySelector('.programme-search').hidden = false;
+    if (groups.some(group => '#' + group.id === window.location.hash)) {
+        category = window.location.hash.slice(1);
+    }
+    update();
+}());
+</script>
 
 </body>
 </html>

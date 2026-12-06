@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — Star University Myanmar</title>
+<meta name="description" content="Learn about Star University (Star International College), a hospitality and tourism school in Yangon founded in 2005: our history, mission, vision, faculty and industry partners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/styleindex.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about-us.css') }}">
+</head>
+<body style="--brand-logo: url('{{ url_for('static', filename='image/star-logo.png') }}');">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ url_for('main.index') }}" aria-label="Star International College Myanmar — home">
+      <img class="brand-logo" src="{{ url_for('static', filename='image/star-logo.png') }}" alt="Star International College Myanmar logo" width="42" height="42">
+      <span class="brand-text">
+        <span class="brand-name">Star International College</span>
+        <span class="brand-sub">MYANMAR</span>
+      </span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="nav-toggle-label" id="nav-toggle-label" aria-hidden="false">
+      <span class="visually-hidden">Open menu</span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+    </label>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="{{ url_for('main.about') }}" aria-current="page">About</a></li>
+        <li><a href="{{ url_for('main.index') }}#programs">Programs</a></li>
+        <li><a href="{{ url_for('main.services') }}">Services</a></li>
+        <li><a href="{{ url_for('main.index') }}#gallery">Gallery</a></li>
+        <li><a href="{{ url_for('main.index') }}#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-nav" href="{{ url_for('main.index') }}#admissions">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="about-page">
+
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="about-hero-layout">
+      <div class="about-hero-copy">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ url_for('main.index') }}">Home</a></li>
+          <li aria-current="page">About Us</li>
+        </ol>
+      </nav>
+      <h1 id="page-title">About Us</h1>
+      <h2 id="hero-learning-heading">Hands-on learning, backed by the industry</h2>
+        <p>Star International College is a hospitality and vocational management school offering educational opportunities for people who want a career in the service industry.</p>
+        <p>Our programs pair practical instruction with on-the-job training at companies across Myanmar. Courses are developed with the support of our industry partners, so students learn skills they can apply straight away in the hotel and hospitality sectors.</p>
+        <a class="btn btn-primary about-learn-more" href="#practical-learning-heading">Learn More <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="about-hero-art">
+        <img src="{{ url_for('static', filename='image/about-hero-illustration.png') }}" alt="Illustration of hospitality and culinary students" width="549" height="307" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="mission" aria-labelledby="mission-heading">
+    <div class="container">
+      <div class="section-intro about-sr-only">
+        <p class="eyebrow">Mission and vision</p>
+        <h2 id="mission-heading">What we do, and where we are heading</h2>
+      </div>
+
+      <div class="mission-panels">
+        <div class="mission-panel">
+          <h3>Our Mission</h3>
+          <ul class="mission-grid" role="list">
+        <li>Develop human resources for the tourism and hospitality industry</li>
+        <li>Supply manpower to the service industry</li>
+        <li>Provide technical consulting to hospitality organizations</li>
+        <li>Give employers a wider pool of skilled labor to choose from</li>
+        <li>Support career development for current and future employees</li>
+        <li>Promote sustainable tourism</li>
+          </ul>
+        </div>
+
+      <figure class="vision">
+        <figcaption>Our Goal</figcaption>
+        <blockquote>
+          <p>To be a recognized leader and pioneer in vocational, higher education and research in the Hospitality and Tourism industry.</p>
+        </blockquote>
+      </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-block offer-two" aria-labelledby="practical-learning-heading">
+    <div class="container split">
+      <div class="split-copy">
+        <h2 id="practical-learning-heading">Practical Learning and Real-World Experience</h2>
+        <p>Our educational programmes combine high-quality practical instruction with valuable on-the-job training opportunities at some of Myanmar’s leading companies. </p>
+        <p>This approach allows students to develop essential skills, gain industry experience, and build confidence in a professional working environment.</p>
+      </div>
+      <figure class="split-media">
+        <img src="{{ url_for('static', filename='image/6256014961125561276.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about-block offer-three" aria-labelledby="industry-learning-heading">
+    <div class="container split">
+      <div class="split-copy">
+        <h2 id="industry-learning-heading">Industry-Relevant Education</h2>
+        <p>Our courses are developed in collaboration with industry partners to ensure that students gain the knowledge and practical skills needed to succeed in the hotel and hospitality sectors.</p>
+        <p>By connecting classroom learning with real-world industry expectations, we prepare students for the challenges and opportunities of their future careers.</p>
+      </div>
+      <figure class="split-media">
+        <img src="{{ url_for('static', filename='image/6256014961125561271.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about-block" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="why-heading">Why Study at Star</h2>
+      </div>
+      <ul class="feature-grid" role="list">
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2l9 5-9 5-9-5 9-5z M5 11v5l7 4 7-4v-5 M21 7v10"/></svg>
+          <h3>Expert faculty</h3>
+          <p>Our instructors are industry experts who bring real-world experience into the classroom.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-5 9 5-9 5-9-5z M3 13l9 5 9-5 M3 17l9 5 9-5"/></svg>
+          <h3>Industry partnerships</h3>
+          <p>We work with leading hospitality organizations to open up opportunities and resources for students.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="3"/><circle cx="4.5" cy="9" r="2.5"/><circle cx="19.5" cy="9" r="2.5"/><path d="M6 21v-4a6 6 0 0 1 12 0v4z M1 20v-4a4 4 0 0 1 4-4 M23 20v-4a4 4 0 0 0-4-4"/></svg>
+          <h3>Student future</h3>
+          <p>We help students find full-time jobs and internships. 80% of our graduates land jobs after graduation.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20 M4 6h16 M4 18h16"/></svg>
+          <h3>Industry-relevant curriculum</h3>
+          <p>Our curriculum is updated regularly to reflect industry trends and needs.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="team" aria-labelledby="team-heading">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Academics and teachers</p>
+        <h2 id="team-heading">Our Team</h2>
+      </div>
+
+      <h3 class="staff-group-title">Who's Behind Star?</h3>
+      <ul class="staff-grid" role="list">
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Daw-Nay-Yi-Aung.png') }}" alt="Daw Nay Yi Aung">
+          <h4>Daw Nay Yi Aung</h4>
+          <p>Founder / President</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Soe-Soe-Moe.png') }}" alt="Daw Soe Soe Moe">
+          <h4>Daw Soe Soe Moe</h4>
+          <p>Director of Academics</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Than-Than-Si.png') }}" alt="Than Than Si">
+          <h4>Than Than Si</h4>
+          <p>Director of Administration and Operation</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Daw-Myo-Myo-Myat.png') }}" alt="Professor Dr. Daw Myo Myo Myat">
+          <h4>Professor Dr. Daw Myo Myo Myat</h4>
+          <p>Principal</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Dr-Ohn.png') }}" alt="Professor Dr. Daw Ohn Mar Ohn">
+          <h4>Professor Dr. Daw Ohn Mar Ohn</h4>
+          <p>Vice Principal</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U-Win-Thint.png') }}" alt="Dr. U Win Tint">
+          <h4>Dr. U Win Tint</h4>
+          <p>Academic Dean</p>
+        </li>
+      </ul>
+      <h3 class="staff-group-title">Teaching staff</h3>
+      <ul class="staff-grid" role="list">
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Myokhaing.png') }}" alt="U Myo Khaing">
+          <h4>U Myo Khaing</h4>
+          <p>Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Minzin.png') }}" alt="U Min Zin">
+          <h4>U Min Zin</h4>
+          <p>Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/NaungNaungLatt.png') }}" alt="U Naung Naung Latt">
+          <h4>U Naung Naung Latt</h4>
+          <p>Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Hlaingtunoo.png') }}" alt="U Hlaing Tun Oo">
+          <h4>U Hlaing Tun Oo</h4>
+          <p>Program Leader, Food Production</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Sai-Than-Hlaing-Soe.png') }}" alt="U Sai Than Hlaing Soe">
+          <h4>U Sai Than Hlaing Soe</h4>
+          <p>Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Toe-Naing.png') }}" alt="U Toe Naing">
+          <h4>U Toe Naing</h4>
+          <p>Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U-Kyaw-Myo-Aung.png') }}" alt="U Kyaw Myo Aung">
+          <h4>U Kyaw Myo Aung</h4>
+          <p>Visiting Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U-Taw-Ka.png') }}" alt="U Thaw Ka">
+          <h4>U Thaw Ka</h4>
+          <p>Visiting Senior Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <div class="img-slot img-slot-portrait" aria-hidden="true"></div>
+          <!-- <img src="{{ url_for('static', filename='image/staff/dr-daw-wint-shwe-yee-aung.jpg') }}" alt="Dr. Daw Wint Shwe Yee Aung"> -->
+          <h4>Dr. Daw Wint Shwe Yee Aung</h4>
+          <p>Visiting Lecturer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Saung-Hay-Man.png') }}" alt="Daw Saung Hay Man Oo">
+          <h4>Daw Saung Hay Man Oo</h4>
+          <p>Lecturer</p>
+        </li>
+      </ul>
+      <h3 class="staff-group-title">Admissions, enrollment and student services</h3>
+      <ul class="staff-grid" role="list">
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U-Aye-Zin-Thaw.png') }}" alt="U Aye Zin Thaw">
+          <h4>U Aye Zin Thaw</h4>
+          <p>Enrollment &amp; Development Manager</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Chu-Hlaing-Moe.png') }}" alt="Daw Chu Hlaing Moe">
+          <h4>Daw Chu Hlaing Moe</h4>
+          <p>Admission Manager</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U-Ye-Gaung.png') }}" alt="U Ye Gaung">
+          <h4>U Ye Gaung</h4>
+          <p>Global Career Service Officer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/May-Phoo-Thant.png') }}" alt="Daw May Phoo Thant">
+          <h4>Daw May Phoo Thant</h4>
+          <p>Global Career Service Officer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Chaw-Ei-Htwe.png') }}" alt="Daw Chaw Ei Htwe">
+          <h4>Daw Chaw Ei Htwe</h4>
+          <p>Admission Officer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Thwe-Thwe-Han.png') }}" alt="Daw Thwe Thwe Han">
+          <h4>Daw Thwe Thwe Han</h4>
+          <p>Student Service Officer</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Chit-Su-Myat.png') }}" alt="Daw Chit Su Myat">
+          <h4>Daw Chit Su Myat</h4>
+          <p>Student Service Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Daw-Hay-Mam-Oo.png') }}" alt="Daw Hay Mam Oo">
+          <h4>Daw Hay Mam Oo</h4>
+          <p>Admission Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Zin-Mar-Naing.png') }}" alt="Daw Zin Mar Naing">
+          <h4>Daw Zin Mar Naing</h4>
+          <p>Admission Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U Min Khant Kyaw.png') }}" alt="U Min Khant Kyaw">
+          <h4>U Min Khant Kyaw</h4>
+          <p>Student Service Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U Tin Htay Oo.png') }}" alt="U Tin Htay Oo">
+          <h4>U Tin Htay Oo</h4>
+          <p>Student Service Coordinator</p>
+        </li>
+      </ul>
+      <h3 class="staff-group-title">Operations and support</h3>
+      <ul class="staff-grid" role="list">
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Lwin Kay Thwe Thein.png') }}" alt="Daw Lwin Kay Thwe Thein">
+          <h4>Daw Lwin Kay Thwe Thein</h4>
+          <p>Finance Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/U Aung Myo THu.png') }}" alt="U Aung Myo Thu">
+          <h4>U Aung Myo Thu</h4>
+          <p>IT Coordinator</p>
+        </li>
+        <li class="staff-card">
+          <img src="{{ url_for('static', filename='image/staff/Salai Aye Thu Yein Tun.png') }}" alt="Salai Aye Thu Yein Tun">
+          <h4>Salai Aye Thu Yein Tun</h4>
+          <p>M&amp;E Coordinator</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about-block" aria-labelledby="clients-heading">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Our partners</p>
+        <h2 id="clients-heading">Our Industry Partners</h2>
+        <p>Leading hotels, bars and venues across Myanmar partner with us for training and recruitment.</p>
+      </div>
+      <ul class="partners-grid client-grid" role="list">
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/taw-win-garden-hotel-client-logo.jpg')}}"> 
+          </div>
+          <span>Taw Win Garden Hotel</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/rose-land-client-logo.jpg')}}"> 
+          </div>
+          <span>Rose Land</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/wh-hotel-client-logo.jpg')}}"> 
+          </div>
+          <span>WH Hotel</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/arthur-bar-client-logo.jpg')}}"> 
+          </div>
+          <span>Arthur Bar</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/mono-club-client-logo.jpg')}}"> 
+          </div>
+          <span>Mono Club</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/inya-lake-client-logo.jpg')}}"> 
+          </div>
+          <span>Inya Lake</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/hotel-karmakyi-client-logo.jpg')}}"> 
+          </div>
+          <span>Hotel Karmakyi</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/rose-garden-hotel-client-logo.jpg')}}"> 
+          </div>
+          <span>Rose Garden Hotel</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/chatrium-hotel-client-logo.jpg')}}"> 
+          </div>
+          <span>Chatrium Hotel</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/vintage-luxury-client-logo.jpg')}}"> 
+          </div>
+          <span>Vintage Luxury</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/bar-karaoke-client-logo.jpg')}}"> 
+          </div>
+          <span>Bar Karaoke</span>
+        </li>
+        <li class="client">
+          <div class="img-slot img-slot-logo" aria-hidden="true">
+            <img src="{{url_for('static', filename='image/partners/sedona-hotel-client-logo.jpg')}}"> 
+          </div>
+          <span>Sedona Hotel</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about-stat" aria-label="Graduates">
+    <div class="container">
+      <p class="about-stat-number">59,618+</p>
+      <p class="about-stat-label">students have graduated from Star over 20 years</p>
+    </div>
+  </section>
+
+  <section class="about-block about-history" aria-labelledby="history-heading">
+    <div class="container split">
+      <div class="split-copy">
+        <p class="eyebrow">Our history</p>
+        <h2 id="history-heading">Star International College, formerly Star Resources Academy</h2>
+        <p>The college was established in May 2005 for young people who want to build a career in the hospitality and tourism industry. It has grown tremendously over the past decade.</p>
+        <p>Today we are proud to be accredited and recognized by:</p>
+        <ul class="check-list">
+          <li>The Ministry of Hotel and Tourism</li>
+          <li>The Myanmar Tourism Federation (MTF)</li>
+          <li>The National Skill Standard Authority (NSSA), for intensive hotel and tourism courses</li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="{{ url_for('static', filename='image/certificate-in-tourism-management-480x320.jpg') }}" alt="Star International College students and staff gathered outside a heritage building" loading="lazy">
+        <img src="{{ url_for('static', filename='image/bachelor-in-hospitality-management.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about-block life" aria-labelledby="life-heading">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Life at Star</p>
+        <h2 id="life-heading">Learning by doing, every day</h2>
+      </div>
+      <div class="life-slideshow" id="life-slideshow" role="region" aria-label="Life at Star photos">
+        <ul class="life-track" role="list">
+          <li class="life-slide"><img src="{{ url_for('static', filename='image/certificate-in-hospitality-human-resources-management-480x320.jpg') }}" alt="Students taking notes in class" loading="lazy"></li>
+          <li class="life-slide"><img src="{{ url_for('static', filename='image/international-culinary-course-480x320.jpg') }}" alt="Culinary students with their finished cakes" loading="lazy"></li>
+          <li class="life-slide"><img src="{{ url_for('static', filename='image/bartending-mixology-course-480x320.jpg') }}" alt="Students practising bar service" loading="lazy"></li>
+          <li class="life-slide"><img src="{{ url_for('static', filename='image/diploma-in-food-preparation-and-culinary-art-480x320.jpg') }}" alt="Culinary students presenting plated dishes" loading="lazy"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band" aria-label="Our teaching philosophy">
+    <div class="container">
+      <blockquote>
+        <p>Tell me and I forget. Teach me and I remember. Involve me and I learn.</p>
+        <footer>Benjamin Franklin (attributed)</footer>
+      </blockquote>
+      <a class="btn btn-primary" href="{{ url_for('main.index') }}#programs">View our programs</a>
+    </div>
+  </section>
+
+  <section class="star-principles" id="star-principles" aria-labelledby="star-heading">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Our approach</p>
+        <h2 id="star-heading">Four Star principles leading to success</h2>
+      </div>
+      <ul class="star-grid" role="list">
+        <li><span class="star-letter" aria-hidden="true">S</span><h3>Skill</h3></li>
+        <li><span class="star-letter" aria-hidden="true">T</span><h3>Theoretical knowledge</h3></li>
+        <li><span class="star-letter" aria-hidden="true">A</span><h3>Attitude</h3></li>
+        <li><span class="star-letter" aria-hidden="true">R</span><h3>Responsibility</h3></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact" class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <div class="brand brand-footer">
+        <span class="brand-name brand-name-footer">Star International College</span>
+      </div>
+      <p>Star International College, a hospitality school in Yangon, Myanmar, established in 2005.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Quick links">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="{{ url_for('main.about') }}">About Us</a></li>
+        <li><a href="{{ url_for('main.index') }}#programs">Programs</a></li>
+        <li><a href="{{ url_for('main.index') }}#why-us">Why Us</a></li>
+        <li><a href="{{ url_for('main.index') }}#gallery">Gallery</a></li>
+        <li><a href="{{ url_for('main.index') }}#admissions">Admissions</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-programs">
+      <h2>Programs</h2>
+      <ul>
+        <li>MBA in Hospitality Management</li>
+        <li>Bachelor in Hospitality Management</li>
+        <li>Diploma in Food Preparation &amp; Culinary Arts</li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h2>Contact</h2>
+      <address>
+        <p>No. 252 A, U Wisara Road, corner of Dhammazedi Road, Kamaryut Township, Yangon</p>
+        <p><a href="tel:+959797004988">(+95) 09 79 700 4988</a><br>
+           <a href="tel:+959797004989">(+95) 09 79 700 4989</a><br>
+           <a href="tel:+95950020302">(+95) 09 50 20 302</a></p>
+        <p>Student services: 9:00 AM to 6:00 PM</p>
+        <p><a href="mailto:info@staruniversity.edu.mm">info@staruniversity.edu.mm</a></p>
+        <p><a href="https://facebook.com/staruniversity.edu" rel="noopener">Facebook</a> ·
+           <a href="https://youtube.com/@StarResourcesAcademy" rel="noopener">YouTube</a> ·
+           <a href="https://t.me/staruniversitymyanmar" rel="noopener">Telegram</a></p>
+      </address>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Star International College Myanmar. All rights reserved.</p>
+      <p>Built with care, for our students.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

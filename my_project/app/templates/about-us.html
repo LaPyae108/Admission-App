@@ -45,11 +45,11 @@
   </div>
 </header>
 
-<main id="main-content">
+<main id="main-content" class="about-page">
 
-  <!-- PAGE TITLE -->
   <section class="page-hero" aria-labelledby="page-title">
-    <div class="container">
+    <div class="about-hero-layout">
+      <div class="about-hero-copy">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <ol>
           <li><a href="{{ url_for('main.index') }}">Home</a></li>
@@ -57,49 +57,67 @@
         </ol>
       </nav>
       <h1 id="page-title">About Us</h1>
-      <p>A hospitality and vocational management school in Yangon, preparing students for careers in hotels, tourism and culinary arts.</p>
-    </div>
-  </section>
-
-  <!-- GRADUATES STAT -->
-  <section class="about-stat" aria-label="Graduates">
-    <div class="container">
-      <p class="about-stat-number">59,618+</p>
-      <p class="about-stat-label">students have graduated from Star over 20 years</p>
-    </div>
-  </section>
-
-  <!-- WHAT WE OFFER -->
-  <section class="about-block offer-one" aria-labelledby="offer-heading">
-    <div class="container split">
-      <div class="split-copy">
-        <p class="eyebrow">What we offer</p>
-        <h2 id="offer-heading">Hands-on learning, backed by the industry</h2>
+      <h2 id="hero-learning-heading">Hands-on learning, backed by the industry</h2>
         <p>Star International College is a hospitality and vocational management school offering educational opportunities for people who want a career in the service industry.</p>
         <p>Our programs pair practical instruction with on-the-job training at companies across Myanmar. Courses are developed with the support of our industry partners, so students learn skills they can apply straight away in the hotel and hospitality sectors.</p>
+        <a class="btn btn-primary about-learn-more" href="#practical-learning-heading">Learn More <span aria-hidden="true">→</span></a>
       </div>
-      <figure class="split-media">
-        <img src="{{ url_for('static', filename='image/bachelor-in-hospitality-management.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
-      </figure>
+      <div class="about-hero-art">
+        <img src="{{ url_for('static', filename='image/about-hero-illustration.png') }}" alt="Illustration of hospitality and culinary students" width="549" height="307" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <section class="about-block" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="why-heading">Why Study at Star</h2>
+      </div>
+      <ul class="feature-grid" role="list">
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2l9 5-9 5-9-5 9-5z M5 11v5l7 4 7-4v-5 M21 7v10"/></svg>
+          <h3>Expert faculty</h3>
+          <p>Our instructors are industry experts who bring real-world experience into the classroom.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-5 9 5-9 5-9-5z M3 13l9 5 9-5 M3 17l9 5 9-5"/></svg>
+          <h3>Industry partnerships</h3>
+          <p>We work with leading hospitality organizations to open up opportunities and resources for students.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="3"/><circle cx="4.5" cy="9" r="2.5"/><circle cx="19.5" cy="9" r="2.5"/><path d="M6 21v-4a6 6 0 0 1 12 0v4z M1 20v-4a4 4 0 0 1 4-4 M23 20v-4a4 4 0 0 0-4-4"/></svg>
+          <h3>Student future</h3>
+          <p>We help students find full-time jobs and internships. 80% of our graduates land jobs after graduation.</p>
+        </li>
+        <li class="feature">
+          <svg class="about-feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20 M4 6h16 M4 18h16"/></svg>
+          <h3>Industry-relevant curriculum</h3>
+          <p>Our curriculum is updated regularly to reflect industry trends and needs.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="about-block offer-two" aria-labelledby="offer-heading">
+   <section class="about-block offer-two" aria-labelledby="practical-learning-heading">
     <div class="container split">
       <div class="split-copy">
-        <h2 id="offer-heading">Practical Learning and Real-World Experience</h2>
+        <h2 id="practical-learning-heading">Practical Learning and Real-World Experience</h2>
         <p>Our educational programmes combine high-quality practical instruction with valuable on-the-job training opportunities at some of Myanmar’s leading companies. </p>
-        <p>This approach allows students to develop essential skills, gain industry experience, and build confidence in a professional working</p>
+        <p>This approach allows students to develop essential skills, gain industry experience, and build confidence in a professional working environment.</p>
       </div>
       <figure class="split-media">
         <img src="{{ url_for('static', filename='image/6256014961125561276.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
       </figure>
     </div>
   </section>
-  <section class="about-block offer-three" aria-labelledby="offer-heading">
+
+
+ 
+
+ 
+  <section class="about-block offer-three" aria-labelledby="industry-learning-heading">
     <div class="container split">
       <div class="split-copy">
-        <h2 id="offer-heading">Industry-Relevant Education</h2>
+        <h2 id="industry-learning-heading">Industry-Relevant Education</h2>
         <p>Our courses are developed in collaboration with industry partners to ensure that students gain the knowledge and practical skills needed to succeed in the hotel and hospitality sectors.</p>
         <p>By connecting classroom learning with real-world industry expectations, we prepare students for the challenges and opportunities of their future careers.</p>
       </div>
@@ -109,9 +127,15 @@
     </div>
   </section>
 
-  <!-- HISTORY -->
-  <section class="about-block" aria-labelledby="history-heading">
-    <div class="container split split-reverse">
+  <section class="about-stat" aria-label="Graduates">
+    <div class="container">
+      <p class="about-stat-number">59,618+</p>
+      <p class="about-stat-label">students have graduated from Star over 20 years</p>
+    </div>
+  </section>
+
+   <section class="about-block about-history" aria-labelledby="history-heading">
+    <div class="container split">
       <div class="split-copy">
         <p class="eyebrow">Our history</p>
         <h2 id="history-heading">Star International College, formerly Star Resources Academy</h2>
@@ -125,37 +149,21 @@
       </div>
       <figure class="split-media">
         <img src="{{ url_for('static', filename='image/certificate-in-tourism-management-480x320.jpg') }}" alt="Star International College students and staff gathered outside a heritage building" loading="lazy">
+        <img src="{{ url_for('static', filename='image/bachelor-in-hospitality-management.jpg') }}" alt="Star students working in a computer lab" loading="lazy">
       </figure>
     </div>
   </section>
 
-  <!-- MISSION & VISION -->
-  <section class="mission" aria-labelledby="mission-heading">
+   <section class="quote-band" aria-label="Our teaching philosophy">
     <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Mission and vision</p>
-        <h2 id="mission-heading">What we do, and where we are heading</h2>
-      </div>
-
-      <ul class="mission-grid" role="list">
-        <li>Develop human resources for the tourism and hospitality industry</li>
-        <li>Supply manpower to the service industry</li>
-        <li>Provide technical consulting to hospitality organizations</li>
-        <li>Give employers a wider pool of skilled labor to choose from</li>
-        <li>Support career development for current and future employees</li>
-        <li>Promote sustainable tourism</li>
-      </ul>
-
-      <figure class="vision">
-        <figcaption>Our vision</figcaption>
-        <blockquote>
-          <p>To be a recognized leader and pioneer in vocational, higher education and research in the Hospitality and Tourism industry.</p>
-        </blockquote>
-      </figure>
+      <blockquote>
+        <p>Tell me and I forget. Teach me and I remember. Involve me and I learn.</p>
+        <footer>Benjamin Franklin (attributed)</footer>
+      </blockquote>
+      <a class="btn btn-primary" href="{{ url_for('main.index') }}#programs">View our programs</a>
     </div>
   </section>
 
-  <!-- LIFE AT STAR -->
   <section class="about-block life" aria-labelledby="life-heading">
     <div class="container">
       <div class="section-intro">
@@ -173,43 +181,12 @@
     </div>
   </section>
 
-  <!-- WHY STUDY -->
-  <section class="about-block" aria-labelledby="why-heading">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Why study at Star</p>
-        <h2 id="why-heading">Four reasons students choose us</h2>
-      </div>
-      <ul class="feature-grid" role="list">
-        <li class="feature">
-          <h3>Expert faculty</h3>
-          <p>Our instructors are industry experts who bring real-world experience into the classroom.</p>
-        </li>
-        <li class="feature">
-          <h3>Industry partnerships</h3>
-          <p>We work with leading hospitality organizations to open up opportunities and resources for students.</p>
-        </li>
-        <li class="feature">
-          <h3>Student future</h3>
-          <p>We help students find full-time jobs and internships. 80% of our graduates land jobs after graduation.</p>
-        </li>
-        <li class="feature">
-          <h3>Industry-relevant curriculum</h3>
-          <p>Our curriculum is updated regularly to reflect industry trends and needs.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ACADEMICS & TEAM -->
   <section class="team" aria-labelledby="team-heading">
     <div class="container">
       <div class="section-intro">
-        <p class="eyebrow">Academics and teachers</p>
-        <h2 id="team-heading">The people behind Star International College</h2>
+        <p class="eyebrow">Stars behind star</p>
+        <h2 id="team-heading">Meet the Team</h2>
       </div>
-
-      <h3 class="staff-group-title">Who's Behind Star?</h3>
       <ul class="staff-grid" role="list">
         <li class="staff-card">
           <img src="{{ url_for('static', filename='image/staff/Daw-Nay-Yi-Aung.png') }}" alt="Daw Nay Yi Aung">
@@ -375,23 +352,11 @@
     </div>
   </section>
 
-  <!-- QUOTE -->
-  <section class="quote-band" aria-label="Our teaching philosophy">
-    <div class="container">
-      <blockquote>
-        <p>Tell me and I forget. Teach me and I remember. Involve me and I learn.</p>
-        <footer>Benjamin Franklin (attributed)</footer>
-      </blockquote>
-      <a class="btn btn-primary" href="{{ url_for('main.index') }}#programs">View our programs</a>
-    </div>
-  </section>
-
-  <!-- PARTNERS -->
   <section class="about-block" aria-labelledby="clients-heading">
     <div class="container">
       <div class="section-intro">
         <p class="eyebrow">Our partners</p>
-        <h2 id="clients-heading">Where our students train and work</h2>
+        <h2 id="clients-heading">Our Industry Partners</h2>
         <p>Leading hotels, bars and venues across Myanmar partner with us for training and recruitment.</p>
       </div>
       <ul class="partners-grid client-grid" role="list">
@@ -470,6 +435,13 @@
       </ul>
     </div>
   </section>
+
+  
+
+ 
+
+  
+  
   <section class="star-principles" id="star-principles" aria-labelledby="star-heading">
     <div class="container">
       <div class="section-intro">
